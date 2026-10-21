@@ -27,9 +27,7 @@ env/
 Thumbs.db
 desktop.ini
 
-# Relatorios intermediarios (subir apenas versao .pdf)
-*.odt
-**/relatorio_executivo_fase2.md
+# Relatórios executivos da Fase 2 (md, odt e pdf são versionados)
 
 # Scripts utilitarios locais de geracao da Fase 2
 Tech Challenge Fase 2/*.py

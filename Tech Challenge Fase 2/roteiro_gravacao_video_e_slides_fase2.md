@@ -11,6 +11,11 @@
 * **André Palermo** — RM 374038
 * **Michel Lages Balbuena** — RM 375667
 
+**Links Executivos de Entrega:**
+* 🎥 **Vídeo Executivo (Pitch para Diretoria - 5 min):** [Apresentação em Vídeo (.mp4)](https://github.com/professoralessandro/FIAP-POS-TECH-AGENTESIA/blob/master/Tech%20Challenge%20Fase%202/assets/Apresentacao-fase-2-fiap.mp4)
+* 📊 **Apresentação Executiva de Apoio (Pitch Deck):** [Apresentação Executiva (.pptx)](https://github.com/professoralessandro/FIAP-POS-TECH-AGENTESIA/blob/master/Tech%20Challenge%20Fase%202/Apresentacao_Executiva_TechChallenge_2.pptx)
+* 📁 **Repositório de Códigos e Gráficos de Alta Resolução:** [assets/](https://github.com/professoralessandro/FIAP-POS-TECH-AGENTESIA/tree/master/Tech%20Challenge%20Fase%202/assets)
+
 ---
 
 ## 1. Diretrizes Executivas para a Gravação
