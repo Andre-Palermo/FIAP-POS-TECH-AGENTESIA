@@ -61,6 +61,16 @@ flowchart LR
 - Todos os payloads de exemplo deste documento são esquemáticos; não representam
   registros reais do dataset.
 
+### Script de verificação local
+
+O script [test_casos_uso_mock.py](../roteiro%20pentest/test_casos_uso_mock.py)
+exercita os nove contratos de caso de uso com fixtures sintéticas e verifica os
+cabeçalhos dos CSVs. Ele não invoca os agentes ou um LLM real.
+
+```powershell
+py -3 "Tech Challenge Fase 2\document\roteiro pentest\test_casos_uso_mock.py"
+```
+
 ---
 
 ## 2. Review Intelligence Agent — Satisfação
