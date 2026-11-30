@@ -1,0 +1,7 @@
+﻿Semana,Versao_Ativa,Volume_Interacoes,Satisfacao_Media_CSAT_1_a_5,Taxa_Avaliacao_Positiva_Pct,Resolvido_Primeiro_Contato_FCR_Pct,Media_Reformulacoes_Por_Sessao,Taxa_Abandono_Sessao_Pct,Latencia_Percentil_95_ms,Evento_Operacional_e_Diagnostico_Oscilacao
+Semana 1 (Implantação v1.0),v1.0 (Sem RAG e Sem Travas),1450,3.1,58.0,54.5,1.8,16.2,1890,Início da operação em produção; primeiras reclamações de respostas genéricas.
+Semana 2 (Operação v1.0),v1.0 (Sem RAG e Sem Travas),1820,2.6,46.5,44.0,2.4,22.8,2640,Queda de percepção (-0.5 pts na satisfação): vendedores contestam penalizações injustas em rotas interestaduais.
+Semana 3 (Vale Crítico v1.0),v1.0 (Pico de Degradação),2310,2.1,34.2,33.3,3.3,31.5,4482,"ALERTA CRÍTICO DE CAUSA RAIZ: Lentidão na API de rastreio + ciclos de 3 chamadas no LLM elevaram a latência para 4,48s e as reformulações para 3,3x."
+Semana 4 (Atualização v1.1),"v1.1 (Com RAG, Travas e Cache)",2400,4.4,88.5,86.0,0.4,4.8,1320,"Virada de percepção (+2.3 pts na satisfação): ativação do RAG com Reordenador Semântico, Disjuntor de API e Revisão Humana."
+Semana 5 (Estabilização v1.1),"v1.1 (Com RAG, Travas e Cache)",2680,4.7,93.2,91.7,0.2,2.4,1164,"Percepção consolidada: 0 alucinações financeiras, proteção de vendedores ativa e frete regional no Agente 3."
+Semana 6 (Maturidade v1.1),"v1.1 (Com RAG, Travas e Cache)",2950,4.8,95.4,93.8,0.1,1.9,1090,Nível de Serviço Ouro atingido: alta satisfação sustentada mesmo com crescimento de +103% no volume de interações.
