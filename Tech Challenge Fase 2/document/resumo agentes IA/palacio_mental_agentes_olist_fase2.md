@@ -581,5 +581,6 @@ condições comerciais.
 
 ## Fontes do projeto
 
+- [Histórias de usuário e casos de uso dos agentes](./casos_de_uso_interacao_agentes_olist.md)
 - [Contexto e plano diretor da Fase 2](../../fase2_contexto_e_plano_diretor.md)
 - [Proposta Agentic AI da Fase 1](../../../Tech%20Challenge%20Fase%201/proposal_agentic_ai_phase1.md)
