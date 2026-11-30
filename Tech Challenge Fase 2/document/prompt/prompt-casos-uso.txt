@@ -1,0 +1,1 @@
+Agora leia a documentacao @palacio_mental_agentes_olist_fase2.md E ir[a criar diversos casos de uso de interacao do usuario com os agentes de IA propostos neste palacio mental. Voce devera criar no formato de historia de usuario com diagramas.
