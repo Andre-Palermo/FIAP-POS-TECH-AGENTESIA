@@ -38,3 +38,23 @@ Tech Challenge Fase 2/*.py
 
 # Backups locais de seguranca
 **/backup*/
+
+# Segredos, credenciais locais e bancos/volumes n8n
+.env
+.env.*
+!.env.example
+.n8n/
+n8n_data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Scripts temporarios de manutencao e artefatos pessoais/midias pesadas da Fase 3
+Tech Challenge Fase 3/_scripts_auxiliares/
+Tech Challenge Fase 3/*.mp4
+Tech Challenge Fase 3/Feedback_FIAP_Avaliação_Entrega_Fase2.png
+
+# Logs e temporarios
+*.log
+tmp/
+temp/

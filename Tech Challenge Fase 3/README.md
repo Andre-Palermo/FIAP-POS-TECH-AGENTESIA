@@ -21,3 +21,4 @@ Esta pasta concentra os artefatos de experimentação, prototipação funcional 
 3. **Base de Conhecimento / Contexto Corporativo:** Dados extraídos do dataset da Olist, regras de negócio, políticas internas, FAQs e reviews estruturados para redução de alucinações.
 4. **Avaliação Crítica e Executiva do Protótipo:** Análise dos benefícios percebidos, limitações identificadas, dificuldades encontradas e roadmap de melhorias futuras.
 5. **Vídeo Executivo (até 5 minutos):** Demonstração prática do protótipo construído, interações reais e impacto esperado para o negócio.
+
